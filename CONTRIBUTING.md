@@ -13,7 +13,7 @@ We follow [the Google Python Style Guide](https://google.github.io/styleguide/py
 
 To avoid confusion around naming, respect code consistency in the repo, including but not limited to naming conventions and code structure.
 
-If you have not already, we recommend [setting up `pre-commit`](docs/01-start.md#optional-additional-setup-for-developers), which runs some of the linters/formatters prior to each commit. The same checks will be required to pass in CI, so this will help make the development process smoother.
+If you have not already, we recommend [setting up `pre-commit`](https://pre-commit.com/#quick-start), which runs some of the linters/formatters prior to each commit. The same checks will be required to pass in CI, so this will help make the development process smoother.
 
 ### Type Annotations
 
